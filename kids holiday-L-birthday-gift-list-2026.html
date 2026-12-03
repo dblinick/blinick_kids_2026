@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayden &amp; Leylah's Hanukkah &amp; Birthday Gift Guide</title>
+  <!-- Load Tailwind CSS for responsive styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter font for high legibility -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    /* Smooth print styling if grandparents want to print the page */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background-color: #ffffff !important;
+      }
+      .gift-card {
+        break-inside: avoid;
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- Top Header Banner -->
+  <header class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white border-b-4 border-amber-400">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs sm:text-sm font-semibold tracking-wide uppercase mb-4">
+        <span>Hanukkah &amp; Birthday</span>
+        <span>&bull;</span>
+        <span>Ages 8–10 &amp; Turning 6</span>
+        <span>&bull;</span>
+        <span>Retailer &amp; Amazon Options</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-4">
+        Ayden &amp; Leylah's Hanukkah &amp; Birthday Gift Guide
+      </h1>
+      <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
+        Hi everyone! We put together this curated list for both kids—<strong class="text-amber-300">13 builder, RC, Yoto &amp; cozy picks</strong> for Ayden (ages 8–10, sizing up to 10-year-old for clothes), plus <strong class="text-pink-300">13 creative, musical, Yoto, squishy &amp; active picks</strong> for Leylah who is turning 6 (great for both Hanukkah nights and her birthday!).
+      </p>
+
+      <!-- Action & Filter Controls -->
+      <div class="no-print mt-8 flex flex-col gap-4 pt-6 border-t border-slate-700/80">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <!-- Kid Filter Pills -->
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter gifts by child">
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-1">Filter by Kid:</span>
+            <button onclick="setKidFilter('all')" data-kid-filter="all" class="kid-btn px-3.5 py-2 rounded-xl text-sm font-semibold bg-white text-slate-900 shadow-sm transition">
+              Both Kids (26)
+            </button>
+            <button onclick="setKidFilter('son')" data-kid-filter="son" class="kid-btn px-3.5 py-2 rounded-xl text-sm font-semibold bg-slate-800 text-slate-200 hover:bg-slate-700 border border-slate-600 transition">
+              Ayden &bull; Ages 8–10 (13)
+            </button>
+            <button onclick="setKidFilter('daughter')" data-kid-filter="daughter" class="kid-btn px-3.5 py-2 rounded-xl text-sm font-semibold bg-slate-800 text-slate-200 hover:bg-slate-700 border border-slate-600 transition">
+              Leylah &bull; Turning 6 (13)
+            </button>
+          </div>
+
+          <!-- Print / Share Helper Buttons -->
+          <div class="flex items-center gap-2">
+            <button onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/15 transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2m-2 0H8v4h8v-4z" />
+              </svg>
+              Print Guide
+            </button>
+          </div>
+        </div>
+
+        <!-- Budget Filter Pills -->
+        <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter gifts by price">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-1">Filter by Budget:</span>
+          <button onclick="setBudgetFilter('all')" data-filter="all" class="filter-btn active px-3.5 py-2 rounded-xl text-sm font-semibold bg-amber-400 text-slate-900 shadow-sm transition">
+            All Budgets
+          </button>
+          <button onclick="setBudgetFilter('under35')" data-filter="under35" class="filter-btn px-3.5 py-2 rounded-xl text-sm font-semibold bg-slate-800 text-slate-200 hover:bg-slate-700 border border-slate-600 transition">
+            Under $35
+          </button>
+          <button onclick="setBudgetFilter('35to70')" data-filter="35to70" class="filter-btn px-3.5 py-2 rounded-xl text-sm font-semibold bg-slate-800 text-slate-200 hover:bg-slate-700 border border-slate-600 transition">
+            $35 – $70
+          </button>
+          <button onclick="setBudgetFilter('over70')" data-filter="over70" class="filter-btn px-3.5 py-2 rounded-xl text-sm font-semibold bg-slate-800 text-slate-200 hover:bg-slate-700 border border-slate-600 transition">
+            $70 – $100
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16">
+
+    <!-- ========================================================= -->
+    <!-- SON SECTION (AGES 8–10)                                   -->
+    <!-- ========================================================= -->
+    <section class="kid-section space-y-10" data-kid="son">
+      <div class="bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-2xl p-6 sm:p-8 shadow-sm border-l-4 border-amber-400">
+        <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold uppercase tracking-wider mb-2">
+          Ayden &bull; Ages 8–10 &bull; 13 Picks
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">
+          Ayden's List: Builder &amp; Mechanic
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-3xl leading-relaxed">
+          Since Ayden loves mini remote-control construction vehicles and taking engines apart to see how they work, every option below uses <strong class="text-amber-300">large snap-together modules, chunky bolts, or ready-to-drive controls</strong>—skipping tiny screws or delicate wires so he can build and play independently.
+        </p>
+      </div>
+
+      <!-- Quick Cheat Sheet Banner (Ayden) -->
+      <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+        <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2 mb-3">
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-amber-100 text-amber-700 font-bold text-sm">&#9733;</span>
+          Quick Cheat Sheet by Budget &amp; Play Style (Ayden)
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+          <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200">
+            <div class="font-bold text-emerald-900 mb-1">Under $35 (Great Stocking / Add-On)</div>
+            <p class="text-emerald-800">
+              <strong>Circuit Explorer Rover</strong> (~$25.99), <strong>BRRRRT 1/64 RC Excavator</strong> (~$30.98), <strong>1/64 RC PRO Forklift</strong> (~$34.99), <strong>Yoto Story Packs</strong> (Captain Underpants, BrainBots Transportation, Boxcar Children — $19.99–$27.99), plus <strong>Size L (10–12)</strong> <strong>Breathable PJs</strong> &amp; <strong>Rain Jacket</strong>.
+            </p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-sky-50/70 border border-sky-200">
+            <div class="font-bold text-sky-900 mb-1">$35 – $70 (Mid-Size STEM Kits)</div>
+            <p class="text-sky-800">
+              <strong>GraviTrax Starter Set</strong> (~$35.99, Target), <strong>Snap Circuits 300-in-1 Kit</strong> (~$40.19, Target), <strong>K'NEX Simple Machines: Gears Set</strong> (~$52.99, Flinn Scientific), or <strong>Snap Circuits Arcade Kit</strong> (~$66.99, Target).
+            </p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200">
+            <div class="font-bold text-amber-900 mb-1">$70 – $100 (Big Main Gift)</div>
+            <p class="text-amber-800">
+              <strong>Snap Circuits Rover Kit</strong> (~$99.99, Target/Amazon).
+            </p>
+          </div>
+        </div>
+      </section>
+
+    <!-- CATEGORY 1: Snap-Together Electronic & Coding Vehicles -->
+    <section class="category-section space-y-6" data-category="snap">
+      <div class="border-b border-slate-200 pb-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Category 1</span>
+        <h2 class="text-2xl font-bold text-slate-900 mt-0.5">Snap-Together Electronic &amp; Coding Vehicles</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">
+          Great for building real motorized machines from scratch using large, easy-to-click plastic snap parts—zero tools or tiny wires needed.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Item 1: Snap Circuits Rover Kit -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="over70">
+          <div>
+            <!-- Product Image -->
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-amber-400 text-slate-900 text-xs font-extrabold uppercase tracking-wide shadow">
+                Top Pick &bull; Ages 8+
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Target
+              </span>
+              <img
+                src="https://target.scene7.com/is/image/Target/GUEST_e4145690-a3de-406d-a45c-2131a16c910d?wid=800&hei=800&qlt=80"
+                alt="Snap Circuits Rover Kit"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <!-- Card Content -->
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  Snap Circuits Rover Kit
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$99.99</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                He can snap color-coded electronic blocks onto a rugged chassis to build his own working remote-control rover complete with lights and a horn.
+              </p>
+              <div class="p-3 rounded-xl bg-amber-50 border border-amber-200/80 text-xs text-amber-900">
+                <strong>Grandparent Tip:</strong> Requires 6 AA batteries and 1 9V battery—taping a pack to the box makes it ready to play on Christmas morning!
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://www.target.com/p/snap-circuits-rover-kit/-/A-94832508" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Target
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+                      <a href="https://www.amazon.com/dp/B000GG7XXK" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Item 2: Snap Circuits 300-in-1 Science Kit -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="35to70">
+          <div>
+            <!-- Product Image -->
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-xs font-semibold shadow-sm">
+                300+ Projects &bull; Ages 8+
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Target
+              </span>
+              <img
+                src="https://target.scene7.com/is/image/Target/GUEST_0a2c87f6-fc80-4a76-b6f7-6d882cc78992?wid=800&hei=800&qlt=80"
+                alt="Snap Circuits 300-in-1 Science Kit"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  Snap Circuits 300-in-1 Science Kit
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$40.19</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                The classic big-kid expansion with <strong>60+ chunky snap-together parts</strong> to build 300+ working electronic gadgets—AM radios, burglar alarms, doorbells, and motor fans—with zero soldering or tiny wires.
+              </p>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                <strong>Why it works well:</strong> Real 8–10 engineering depth using large, color-coded plastic blocks that snap onto a sturdy grid.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://www.target.com/p/snap-circuits-300-in-1-science-kits/-/A-90647237" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Target
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="https://www.amazon.com/dp/B0000683A4" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Item 3: Educational Insights Circuit Explorer Rover -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+          <div>
+            <!-- Product Image -->
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-teal-600 text-white text-xs font-semibold shadow-sm">
+                Extra-Chunky Blocks
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Target
+              </span>
+              <img
+                src="https://target.scene7.com/is/image/Target/GUEST_c5377118-2e1f-4026-a777-d4d8059cf4ab?wid=800&hei=800&qlt=80"
+                alt="Educational Insights Circuit Explorer Rover"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  Circuit Explorer Rover
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$25.99</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Features extra-chunky interlocking blocks that snap together in minutes to power up a light-up space rover, communications station, and charging station.
+              </p>
+              <div class="p-3 rounded-xl bg-amber-50 border border-amber-200/80 text-xs text-amber-900">
+                <strong>Grandparent Tip:</strong> Uses 9 AAA batteries total across the rover and stations.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://www.target.com/p/educational-insights-circuit-explorer-rover/-/A-82601515" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Target
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+                      <a href="https://www.amazon.com/dp/B08BXPR362" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Item 4 (Ayden): Snap Circuits Arcade -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="35to70">
+          <div>
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-amber-400 text-slate-900 text-xs font-extrabold uppercase tracking-wide shadow">
+                20+ Games &bull; 200+ Projects
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Target
+              </span>
+              <img
+                src="https://target.scene7.com/is/image/Target/GUEST_5cfeda45-7d9d-45ec-b317-7d069b75363d?wid=800&hei=800&qlt=80"
+                alt="Snap Circuits Arcade Science Kit"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  Snap Circuits Arcade Kit
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$66.99</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Uses large, color-coded snap blocks to build 20+ playable arcade games, a programmable LED word fan, and 200+ electronic projects—zero soldering or tiny screws.
+              </p>
+              <div class="p-3 rounded-xl bg-amber-50 border border-amber-200/80 text-xs text-amber-900">
+                <strong>Grandparent Tip:</strong> Uses 3 AA batteries—easy to include a pack!
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://www.target.com/p/snap-circuits-arcade-science-kits/-/A-90647235" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Target
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="https://www.amazon.com/dp/B00VKRK7K0" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CATEGORY 2: Chunky Take-Apart & Simple Machine Sets -->
+    <section class="category-section space-y-6" data-category="workshop">
+      <div class="border-b border-slate-200 pb-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Category 2</span>
+        <h2 class="text-2xl font-bold text-slate-900 mt-0.5">Chunky Take-Apart &amp; Simple Machine Sets</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">
+          Great for the "unscrew it, rebuild it, and crank the gears" workshop feel without frustrating small hardware.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Item 4: GraviTrax Ravensburger Starter Set Construction Marble Run -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="35to70">
+          <div>
+            <!-- Product Image -->
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/90 text-amber-300 text-xs font-bold shadow-sm">
+                122 Pieces &bull; Gravity &amp; Magnetism
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Target
+              </span>
+              <img
+                src="https://target.scene7.com/is/image/Target/GUEST_f66671fa-6272-4aa6-8e15-65998949f583?wid=800&hei=800&qlt=80"
+                alt="GraviTrax Ravensburger Starter Set Construction Marble Run"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  GraviTrax Starter Set (Marble Run)
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$35.99</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Modular <strong>gravity-powered track system</strong> with 122 large hexagonal tiles, curves, junctions, and a <strong>magnetic cannon</strong>—snap together custom marble rollercoasters and test physics in action!
+              </p>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                <strong>Why it works well:</strong> Big, easy-to-place interlocking tiles with real age 8–10 engineering depth and zero tiny screws.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://www.target.com/p/gravitrax-ravensburger-starter-set-construction-marble-runs/-/A-1013642330" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Target
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="https://www.amazon.com/dp/B07B765G75" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Item 5: K'NEX Education Intro to Simple Machines: Gears Set -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="35to70">
+          <div>
+            <!-- Product Image -->
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-cyan-700 text-white text-xs font-semibold shadow-sm">
+                7 Working Gear Models
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Flinn Scientific
+              </span>
+              <img
+                src="https://www.flinnsci.com/globalassets/products/all-product-images/ap6951.jpg"
+                alt="K'NEX Simple Machines: Gears Set"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  K'NEX Simple Machines: Gears Set
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$52.99</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Uses large, color-coded rods and chunky interlocking gears to build 7 working hand-cranked machines, teaching how real engines and transmissions transfer power.
+              </p>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                <strong>Why it works well:</strong> Classroom-grade STEM set (grades 3–5) with large gears that click together without tools.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://www.flinnsci.com/introduction-to-simple-machines-gears/AP6951" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-semibold text-sm shadow-sm transition">
+              View at Flinn Scientific
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+                      <a href="https://www.amazon.com/s?k=K%27NEX+Education+Intro+to+Simple+Machines+Gears+Set" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              Search on Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CATEGORY 3: Ready-to-Run Desktop RC Construction Vehicles -->
+    <section class="category-section space-y-6" data-category="rc">
+      <div class="border-b border-slate-200 pb-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Category 3</span>
+        <h2 class="text-2xl font-bold text-slate-900 mt-0.5">Ready-to-Run Desktop RC Construction Vehicles</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">
+          Zero assembly required—these match the exact 1:64 tabletop scale of the mini dump truck he already loves.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Item 6: 1/64 RC PRO R/C Forklift with App Control -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+          <div>
+            <!-- Product Image -->
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-amber-400 text-slate-900 text-xs font-extrabold uppercase tracking-wide shadow">
+                Pairs With His Truck
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                RC Car World
+              </span>
+              <img
+                src="https://rccarworld.com/wp-content/uploads/2026/10/rcphg4-243grn.jpg"
+                alt="1/64 RC PRO Forklift with App Control Green"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  1/64 RC PRO Forklift with App Control
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$34.99</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Arrives fully assembled with a <strong>working motorized lift mast</strong> that he can drive using either the included wireless remote or a touchscreen phone app. Recharges via USB.
+              </p>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                <strong>Why it works well:</strong> Same 1:64 scale as his Micro Movers dump truck so he can load and unload cargo on a table.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://rccarworld.com/product/1-64-rc-pro-r-c-forklift-with-app-control-green/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-sm transition">
+              View at RC Car World
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+                      <a href="https://www.amazon.com/dp/B0HC3H8ZGL" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Item 8 (Ayden): BRRRRT 1/64 Remote Control Mini Excavator -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+          <div>
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-amber-400 text-slate-900 text-xs font-extrabold uppercase tracking-wide shadow">
+                Alloy Bucket &bull; 1:64 Scale
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                BRRRRT
+              </span>
+              <img
+                src="https://brrrrt.com/cdn/shop/files/brrrrt-1-64-remote-control-mini-excavator.jpg?v=1772161989"
+                alt="BRRRRT 1/64 Remote Control Mini Excavator"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  BRRRRT 1/64 RC Mini Excavator
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$30.98</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                True 1:64 tabletop scale with an <strong>alloy digging bucket, 360-degree rotating cab, and built-in engine sounds</strong>—USB rechargeable and pairs seamlessly with his dump truck.
+              </p>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                <strong>Why it works well:</strong> Fully assembled right out of the box with 8-channel proportional controls.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://brrrrt.com/products/brrrrt-1-64-remote-control-mini-excavator" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-semibold text-sm shadow-sm transition">
+              View at BRRRRT
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="https://www.amazon.com/dp/B0FK4GKDGN" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- AYDEN CATEGORY 4: Cozy & Washable Apparel -->
+    <section class="category-section space-y-6" data-category="ayden-apparel">
+      <div class="border-b border-slate-200 pb-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-slate-600">Category 4</span>
+        <h2 class="text-2xl font-bold text-slate-900 mt-0.5">Cozy &amp; Washable Apparel (Size Up: Boys' 10 / Large)</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">
+          Super washable, stain-resistant layers and breathable pajamas—please size up to <strong>Boys' Large (10 / 10–12)</strong> for all of Ayden's clothing!
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Item 10 (Ayden): Washable Black Rain Jacket -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+          <div>
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-sky-700 text-white text-xs font-semibold shadow-sm">
+                Size L (10–12) &bull; Waterproof
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Target
+              </span>
+              <img
+                src="https://target.scene7.com/is/image/Target/GUEST_996f371d-444d-4913-9338-523e6f9262bb?wid=800&hei=800&qlt=80"
+                alt="Cat &amp; Jack Boys' Unlined Rain Jacket Black"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  Cat &amp; Jack™ Rain Jacket (Black)
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$16.80</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Lightweight, unlined waterproof rain shell with a hood—layers easily over his fleece jacket, wipes clean, and is machine washable.
+              </p>
+              <div class="p-3 rounded-xl bg-amber-50 border border-amber-200/80 text-xs text-amber-900">
+                <strong>Sizing Note:</strong> Please grab <strong>Boys' Large (10–12)</strong>! Also check Columbia Boys' Glennaker Rain Jacket on Amazon.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://www.target.com/p/boys-39-unlined-rain-jacket-cat-38-jack-8482-black-m/-/A-94938052" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Target
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="https://www.amazon.com/s?k=Columbia+Boys+Glennaker+Rain+Jacket+Large" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              Search Columbia Rain Jacket on Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Item 11 (Ayden): Breathable Soft 2pc Pajama Set -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+          <div>
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-sky-600 text-white text-xs font-semibold shadow-sm">
+                Size L (10–12) &bull; Breathable
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Target
+              </span>
+              <img
+                src="https://target.scene7.com/is/image/Target/GUEST_6a66b846-b9ef-4199-b59c-634bebba0244?wid=800&hei=800&qlt=80"
+                alt="Cat &amp; Jack Boys' Long Sleeve 2pc Pajama Set"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  Cat &amp; Jack™ Breathable 2pc Pajamas
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$12.00</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Lightweight, breathable cotton-blend long sleeve top and elastic-waist pants with zero scratchy tags—keeps him comfy without overheating.
+              </p>
+              <div class="p-3 rounded-xl bg-amber-50 border border-amber-200/80 text-xs text-amber-900">
+                <strong>Sizing Note:</strong> Please grab <strong>Boys' Large (10–12)</strong>!
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://www.target.com/p/boys-39-wildcat-athletic-long-sleeve-shirt-and-pants-2pc-pajama-set-cat-38-jack-8482-navy-blue-brown-m/-/A-1010055928" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Target
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="https://www.amazon.com/s?k=Burts+Bees+Baby+Boys+100+Cotton+Pajamas+Size+10" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              Search 100% Cotton PJs on Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- AYDEN CATEGORY 5: Longer-Form Yoto Story & STEM Audio Packs -->
+    <section class="category-section space-y-6" data-category="ayden-yoto">
+      <div class="border-b border-slate-200 pb-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-orange-600">Category 5</span>
+        <h2 class="text-2xl font-bold text-slate-900 mt-0.5">Longer-Form Yoto Story &amp; STEM Audio Packs</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">
+          Multi-card chapter-book series and vehicle-themed STEM audio adventures built for ages 8–10.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Item 12 (Ayden): The Boxcar Children Collection -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+          <div>
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-orange-600 text-white text-xs font-semibold shadow-sm">
+                Mystery Chapter Pack &bull; 4 Books
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Yoto US
+              </span>
+              <img
+                src="https://cdn.shopify.com/s/files/1/0310/7487/7577/files/upqNH6-JKszqnE0xWkvs_cC3AgjmV64C8LNq573cHk.png?v=1773233078"
+                alt="Yoto The Boxcar Children Collection"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  Yoto: The Boxcar Children Collection
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$27.99</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                The classic 4-book mystery chapter series following the Alden siblings as they solve mysteries, build campfires, and live independently in an old railway boxcar.
+              </p>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                <strong>Why it works well:</strong> Long-form mystery &amp; adventure chapters that keep 8–10 year olds hooked at bedtime or on road trips.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://us.yotoplay.com/products/the-boxcar-children-collection-1" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Yoto US
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="https://www.amazon.com/s?k=Yoto+The+Boxcar+Children+Collection" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              Search on Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Item 13 (Ayden): Captain Underpants Pack -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+          <div>
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-amber-500 text-slate-900 text-xs font-extrabold shadow-sm">
+                Comedy Chapter Pack
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Yoto US
+              </span>
+              <img
+                src="https://cdn.shopify.com/s/files/1/0310/7487/7577/files/Le9rTzlylWYDOor04-iqrbb0QpX4OWaAIxw2Z9rnhJs.png?v=1778486858"
+                alt="Yoto Captain Underpants Pack"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  Yoto Captain Underpants Pack
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$19.99</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Nonstop laughs with fourth-graders George and Harold as their homemade superhero comes to life—full-length comedic chapter stories.
+              </p>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                <strong>Why it works well:</strong> High-energy narration that keeps 8–10 year olds entertained while building or relaxing.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://us.yotoplay.com/products/captain-underpants-pack" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Yoto US
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="https://www.amazon.com/s?k=Yoto+Captain+Underpants+Pack" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              Search on Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Item 14 (Ayden): BrainBots Transportation -->
+        <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+          <div>
+            <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-semibold shadow-sm">
+                STEM &amp; Vehicles &bull; Audio Pack
+              </span>
+              <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                Yoto US
+              </span>
+              <img
+                src="https://cdn.shopify.com/s/files/1/0310/7487/7577/files/58DZ__1f940RWdgL55Oq34j5iG3ql4omub3geUY7V2U.png?v=1770976606"
+                alt="Yoto BrainBots Transportation Pack"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-baseline justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                  Yoto BrainBots: Transportation
+                </h3>
+                <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$23.99</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Join the BrainBots—Nellie, Buzz, and Gibbs—as they shrink down to explore how cars, trains, planes, ships, and heavy machines actually work!
+              </p>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                <strong>Why it works well:</strong> Tailored to Ayden's love of vehicles and engineering, with interactive quizzes built into the cards.
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 space-y-2">
+            <a href="https://us.yotoplay.com/products/brainbots-transportation" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm shadow-sm transition">
+              View at Yoto US
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="https://www.amazon.com/s?k=Yoto+BrainBots+Transportation" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              Search on Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+    </section>
+    <!-- ========================================================= -->
+    <section class="kid-section space-y-10 pt-6 border-t-2 border-slate-200" data-kid="daughter">
+      <div class="bg-gradient-to-r from-rose-900 via-fuchsia-900 to-indigo-900 text-white rounded-2xl p-6 sm:p-8 shadow-sm border-l-4 border-pink-400">
+        <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-pink-400/20 text-pink-200 text-xs font-bold uppercase tracking-wider mb-2">
+          Leylah &bull; Turning 6 &bull; Hanukkah &amp; Birthday (13 Picks)
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">
+          Leylah's List: Dancer, Artist &amp; Storyteller
+        </h2>
+        <p class="text-rose-100 text-sm sm:text-base mt-2 max-w-3xl leading-relaxed">
+          Since Leylah is turning 6 right around Hanukkah, we put together a bigger list of <strong class="text-white">10 picks</strong> across her favorite things: <strong class="text-pink-300">longer-form Yoto chapter stories (no Frozen/Disney sing-alongs!), piano &amp; dancing, the squishy trend (100% glitter-free!), coloring &amp; stickers, building castles, and swimming</strong>.
+        </p>
+      </div>
+
+      <!-- Quick Cheat Sheet Banner (Leylah) -->
+      <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+        <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2 mb-3">
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-pink-100 text-pink-700 font-bold text-sm">&#9733;</span>
+          Quick Cheat Sheet by Budget &amp; Occasion (Leylah)
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+          <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200">
+            <div class="font-bold text-emerald-900 mb-1">Under $35 (Great Hanukkah Nights)</div>
+            <p class="text-emerald-800">
+              <strong>NeeDoh Mello Mallo</strong> (~$5.99), <strong>Sticker WOW!</strong> (~$8.49), <strong>Breathable 2pc Pajamas</strong> (~$12.00), <strong>Rainbow Swim Goggles</strong> (~$18.00), <strong>Light-Up Tracing Pad</strong> (~$19.24), <strong>Scribble Scrubbies Lagoon</strong> (~$21.99), <strong>LEGO Creator Unicorn Castle</strong> (~$24.99), plus <strong>Yoto Chapter Packs</strong> (Princess in Black, Ivy &amp; Bean, Mercy Watson, Magic Treehouse, Zoey &amp; Sassafras — $15.19–$31.99).
+            </p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-sky-50/70 border border-sky-200">
+            <div class="font-bold text-sky-900 mb-1">$35 – $70 (Big Birthday / Main Gifts)</div>
+            <p class="text-sky-800">
+              <strong>Yoto Wireless Headphones</strong> (~$35.99, Yoto/Amazon).
+            </p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200">
+            <div class="font-bold text-rose-900 mb-1">Parent Sanity Notes</div>
+            <p class="text-rose-800">
+              1) For her Yoto, Leylah loves <strong>longer-form chapter stories</strong> (no Frozen/Disney sing-alongs). 2) <strong>No glitter in the house</strong>, please—everything on this list is 100% glitter-free!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- DAUGHTER CATEGORY 1: Longer-Form Yoto Stories, Piano & Dancing -->
+      <section class="category-section space-y-6" data-category="music-stories">
+        <div class="border-b border-slate-200 pb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Category 1</span>
+          <h3 class="text-2xl font-bold text-slate-900 mt-0.5">Longer-Form Yoto Stories, Piano &amp; Dancing</h3>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Chapter-book audiobooks for her Yoto Player (no sing-alongs!), plus hands-on music and movement gear.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Daughter Item 1: Yoto Magic Treehouse Collection -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-amber-400 text-slate-900 text-xs font-extrabold uppercase tracking-wide shadow">
+                  8 Chapter Books &bull; Yoto
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Target
+                </span>
+                <img
+                  src="https://target.scene7.com/is/image/Target/GUEST_3e74e47b-47c9-4e02-81a9-d31f6bd205b3?wid=800&hei=800&qlt=80"
+                  alt="Yoto The Magic Treehouse Card Collection (8 Audio Card Pack)"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Yoto Magic Treehouse Collection (8 Cards)
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$26.24</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Eight full-length chapter book audiobooks (dinosaurs, knights, mummies, pirates, and more) that plug right into her Yoto Player for hours of screen-free storytime.
+                </p>
+                <div class="p-3 rounded-xl bg-rose-50 border border-rose-200/80 text-xs text-rose-900">
+                  <strong>Hanukkah Tip:</strong> 8 cards = 1 card per night of Hanukkah if you want to split up the box!
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://www.target.com/p/yoto-the-magic-treehouse-card-collection-8-audio-card-pack/-/A-1006295326" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Target
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+                        <a href="https://www.amazon.com/dp/B09NZW9FN4" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          </article>
+
+          <!-- Daughter Item 2: Yoto Zoey & Sassafras Collection -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-purple-600 text-white text-xs font-semibold shadow-sm">
+                  6 Chapter Books &bull; Yoto
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Yoto US
+                </span>
+                <img
+                  src="https://media-static.yotomedia.com/yoto/pub/oRy3FdMsqb_VxeKKfwWlzVbm27IsviTzzbXMU-dJhEI"
+                  alt="The Zoey and Sassafras Collection (6 Yoto Cards)"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Yoto Zoey &amp; Sassafras Collection (6 Cards)
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$31.99</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Follows Zoey and her cat Sassafras across 6 longer-form chapter stories as they solve magical animal mysteries using science experiments and curiosity.
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Engaging chapter-book series tailored for ages 6–8, completely free of repetitive sing-alongs.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://us.yotoplay.com/products/the-zoey-and-sassafras-collection" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Yoto US
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+                        <a href="https://www.amazon.com/s?k=Yoto+Zoey+and+Sassafras+Collection" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              Search on Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          </article>
+
+          <!-- Leylah Item 3: Yoto Wireless Headphones -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="35to70">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-xs font-semibold shadow-sm">
+                  Bluetooth + Aux &bull; Volume-Safe
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Yoto US
+                </span>
+                <img
+                  src="https://cdn.shopify.com/s/files/1/0310/7487/7577/files/346326_V03_HP_1200x630.png?v=1774025410"
+                  alt="Yoto Wireless Headphones for Kids"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Yoto Wireless Kids Headphones
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$35.99</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Kid-safe, volume-limiting headphones with 20 hours of battery life—pairs wirelessly with her Yoto Player for storytime and includes a braided aux cable that plugs into her piano keyboard too.
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Foldable and durable for car trips, quiet reading time, or solo piano practice.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://us.yotoplay.com/products/wireless-headphones" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Yoto US
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="https://www.amazon.com/dp/B0C825B1L3" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+                View at Amazon
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Leylah Item 4c: The Princess in Black Pack -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-orange-600 text-white text-xs font-semibold shadow-sm">
+                  Chapter Book Pack &bull; Ages 5–8
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Yoto US
+                </span>
+                <img
+                  src="https://cdn.shopify.com/s/files/1/0310/7487/7577/files/WK6Uv0AwYjXwwjVPLgEAS7DNji_wpxP_iQcrIdmgCqg.png?v=1773227786"
+                  alt="Yoto The Princess in Black Pack"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Yoto: The Princess in Black Pack
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$15.19</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Princess Magnolia seems like a proper princess—until monster alarms ring and she transforms into the brave Princess in Black! Funny, fast-paced chapter stories.
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Ideal longer-form chapter listening for a 6-year-old—zero sing-alongs!
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://us.yotoplay.com/products/the-princess-in-black-pack" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Yoto US
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="https://www.amazon.com/s?k=Yoto+The+Princess+in+Black+Pack" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+                Search on Amazon
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Leylah Item 4d: The Mercy Watson Pack -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-orange-600 text-white text-xs font-semibold shadow-sm">
+                  6-Book Chapter Pack
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Yoto US
+                </span>
+                <img
+                  src="https://cdn.shopify.com/s/files/1/0310/7487/7577/files/EopKnGTqiIWpzhuqq2w2xWSJWkME1pPfRPNhIph3Y8s_a2dcbc3f-54c2-4a9c-81b7-77d2cae151b1.png?v=1779967870"
+                  alt="Yoto The Mercy Watson Pack"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Yoto: The Mercy Watson Pack
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$23.99</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Join Mercy Watson, the buttered-toast-loving pig, in 6 hilarious chapter books by Kate DiCamillo full of neighborhood hijinks and warm humor.
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Classic, laugh-out-loud early chapter stories great for bedtime wind-down.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://us.yotoplay.com/products/the-mercy-watson-pack" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Yoto US
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="https://www.amazon.com/s?k=Yoto+The+Mercy+Watson+Pack" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+                Search on Amazon
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Leylah Item 4e: The Ivy and Bean Pack -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-orange-600 text-white text-xs font-semibold shadow-sm">
+                  Chapter Book Pack &bull; Ages 6–9
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Yoto US
+                </span>
+                <img
+                  src="https://cdn.shopify.com/s/files/1/0310/7487/7577/files/ee5eZJPNhL6TuuX_CrAhcWzN7iwY99KZRQ-tvl1411w.png?v=1773311185"
+                  alt="Yoto The Ivy and Bean Pack"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Yoto: The Ivy and Bean Pack
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$21.59</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Unlikely best friends Ivy and Bean team up for backyard schemes, big ideas, and hilarious neighborhood adventures in this beloved chapter-book collection.
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Long-form friendship stories that grow with her from age 6 through 8+.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://us.yotoplay.com/products/the-ivy-and-bean-pack" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Yoto US
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="https://www.amazon.com/s?k=Yoto+The+Ivy+and+Bean+Pack" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+                Search on Amazon
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- DAUGHTER CATEGORY 2: The Squishy Trend -->
+      <section class="category-section space-y-6" data-category="squishy">
+        <div class="border-b border-slate-200 pb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-fuchsia-600">Category 2</span>
+          <h3 class="text-2xl font-bold text-slate-900 mt-0.5">The Squishy Trend</h3>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            The viral ultra-squishy sensory toy she loves—100% mess-free and glitter-free.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Leylah Item 6: NeeDoh Mello Mallo -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-fuchsia-600 text-white text-xs font-semibold shadow-sm">
+                  Hanukkah Night Pick
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Target
+                </span>
+                <img
+                  src="https://target.scene7.com/is/image/Target/GUEST_9e174210-e232-44cf-b838-4dfc7465922e?wid=800&hei=800&qlt=80"
+                  alt="NeeDoh Mello Mallo"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    NeeDoh Mello Mallo Squishy
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$5.99</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  The viral marshmallow-soft NeeDoh squishy—super satisfying slow-rebound squeeze in fun pastel colors, completely glitter-free.
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Durable, non-sticky, and easy to toss in a backpack or keep by her reading chair.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://www.target.com/p/nee-doh-mello-mallow/-/A-94856724" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Target
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+                        <a href="https://www.amazon.com/dp/B0DV4BCCHV" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- DAUGHTER CATEGORY 3: Coloring, Tracing & Stickers -->
+      <section class="category-section space-y-6" data-category="art-stickers">
+        <div class="border-b border-slate-200 pb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Category 3</span>
+          <h3 class="text-2xl font-bold text-slate-900 mt-0.5">Coloring, Tracing &amp; Stickers</h3>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Creative, screen-free art activities she can pull out anytime.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Daughter Item 7: Crayola Light-Up Tracing Pad -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-pink-600 text-white text-xs font-semibold shadow-sm">
+                  34 Pieces &bull; Ages 6+
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Target
+                </span>
+                <img
+                  src="https://target.scene7.com/is/image/Target/GUEST_198a92c5-de7a-4d37-a190-96fc44ba6d78?wid=800&hei=800&qlt=80"
+                  alt="Crayola Light Up Tracing Pad, Pink"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Crayola Light-Up Tracing Pad (Pink)
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$19.24</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Ultra-thin LED light tablet with 12 colored pencils, graphite pencil, tracing sheets, and blank paper so she can trace and color animals, fashion, and scenes like a pro.
+                </p>
+                <div class="p-3 rounded-xl bg-amber-50 border border-amber-200/80 text-xs text-amber-900">
+                  <strong>Grandparent Tip:</strong> Uses 3 AA batteries—easy to include a pack!
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://www.target.com/p/crayola-light-up-tracing-pad-pink/-/A-52398834" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Target
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+                        <a href="https://www.amazon.com/dp/B0084JUNVU" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          </article>
+
+          <!-- Daughter Item 8: Melissa & Doug Sticker WOW! -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-xs font-semibold shadow-sm">
+                  300 Stickers &bull; Mess-Free
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Target
+                </span>
+                <img
+                  src="https://target.scene7.com/is/image/Target/GUEST_dd55269d-0e93-4ed1-8797-2139810a444f?wid=800&hei=800&qlt=80"
+                  alt="Melissa &amp; Doug Sticker WOW! Activity Pad and Sticker Stamper"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Melissa &amp; Doug Sticker WOW! Stamper
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$8.49</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  A collectible dog-shaped sticker stamper pre-loaded with 300 surprise stickers plus a 24-page counting, matching, and coloring pad—zero loose sticker backing on the floor!
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Great Hanukkah night gift or car/restaurant activity.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://www.target.com/p/melissa-38-doug-sticker-wow-24-page-activity-pad-and-sticker-stamper-with-300-stickers-dog/-/A-94411959" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Target
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+                        <a href="https://www.amazon.com/dp/B0CLH7HVMS" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          </article>
+
+          <!-- Leylah Item 8b: Crayola Scribble Scrubbies Ocean Glow Lagoon -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-cyan-600 text-white text-xs font-semibold shadow-sm">
+                  Color, Wash &amp; Repeat &bull; 12pc
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Target
+                </span>
+                <img
+                  src="https://target.scene7.com/is/image/Target/GUEST_85cd5045-b6f3-48a1-b858-5ddf83ae8f80?wid=800&hei=800&qlt=80"
+                  alt="Crayola Scribble Scrubbies Ocean Glow Lagoon Toy Set"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Crayola Scribble Scrubbies Ocean Lagoon
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$21.99</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Includes 4 washable ocean pets, a lagoon tub, scrub brush, and washable markers so she can color them, give them a bath, and re-color them over and over—zero glitter!
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Combines coloring with water play for endless replay value.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://www.target.com/p/crayola-scribble-scrubbie-ocean-glow-lagoon/-/A-89227132" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Target
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="https://www.amazon.com/dp/B07MWVDK5N" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+                View Scribble Scrubbies on Amazon
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- DAUGHTER CATEGORY 4: Building & Swimming -->
+      <section class="category-section space-y-6" data-category="build-swim">
+        <div class="border-b border-slate-200 pb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Category 4</span>
+          <h3 class="text-2xl font-bold text-slate-900 mt-0.5">Building &amp; Swimming Fun</h3>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Open-ended magnetic castle building plus sparkly gear for the pool.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Daughter Item 9: LEGO Creator 3-in-1 Unicorn Castle -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-amber-400 text-slate-900 text-xs font-extrabold uppercase tracking-wide shadow">
+                  3-in-1 Building Set &bull; 390 Pcs
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Target
+                </span>
+                <img
+                  src="https://target.scene7.com/is/image/Target/GUEST_e3919f49-802f-472f-9441-5ef3f0e0541e?wid=800&hei=800&qlt=80"
+                  alt="LEGO Creator 3 in 1 Unicorn Castle Building Toy 31175"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    LEGO Creator 3-in-1 Unicorn Castle
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$24.99</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Three different builds in one box—a rainbow Unicorn Castle, a Unicorn Ship, or a Unicorn Playground—complete with unicorn figures and colorful LEGO bricks.
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Combines imaginative pretend play with hands-on LEGO building she can rebuild three ways.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://www.target.com/p/lego-creator-3-in-1-unicorn-castle-building-toy-31175/-/A-94152693" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Target
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="https://www.amazon.com/s?k=LEGO+Creator+3+in+1+Unicorn+Castle+31175" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+                Search on Amazon
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Daughter Item 10: H2O Life Rainbow Bling Swim Goggles -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-sky-600 text-white text-xs font-semibold shadow-sm">
+                  Pool Ready &bull; Anti-Fog
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Target
+                </span>
+                <img
+                  src="https://target.scene7.com/is/image/Target/GUEST_5c3a859c-a45c-40b5-9307-62f3042519f8?wid=800&hei=800&qlt=80"
+                  alt="H2O Life Kids' Rainbow Bling Swim Goggles"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    H2O Life Rainbow Bling Swim Goggles
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$18.00</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Multicolored rhinestone-trimmed swim goggles with soft silicone seals and anti-fog lenses—makes swim lessons and pool days extra special.
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Easy-adjust strap sized for kids, so she can put them on herself.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://www.target.com/p/h2o-life-kids-rainbow-bling-swim-goggles-multicolored-with-rhinestones/-/A-1010768522" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Target
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+                        <a href="https://www.amazon.com/dp/B0GQCQLJSB" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+              View at Amazon
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- LEYLAH CATEGORY 5: Cozy & Breathable Pajamas -->
+      <section class="category-section space-y-6" data-category="leylah-apparel">
+        <div class="border-b border-slate-200 pb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Category 5</span>
+          <h3 class="text-2xl font-bold text-slate-900 mt-0.5">Cozy &amp; Breathable Pajamas</h3>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Lightweight, breathable cotton-blend pajamas for comfy sleep without overheating.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Leylah Item 12: Breathable Cotton 2pc Pajama Set -->
+          <article class="gift-card group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between transition hover:shadow-md" data-budget="under35">
+            <div>
+              <div class="relative h-56 bg-white border-b border-slate-100 p-4 flex items-center justify-center overflow-hidden">
+                <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-fuchsia-600 text-white text-xs font-semibold shadow-sm">
+                  Breathable &amp; Soft
+                </span>
+                <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-sm text-white text-xs font-bold">
+                  Target
+                </span>
+                <img
+                  src="https://target.scene7.com/is/image/Target/GUEST_5c4feafe-746c-430d-a5e3-70a966ec4d13?wid=800&hei=800&qlt=80"
+                  alt="Cat &amp; Jack Girls' Treats Cafe Breathable 2pc Pajama Set"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-baseline justify-between gap-2 mb-2">
+                  <h4 class="text-lg font-bold text-slate-900 leading-snug">
+                    Cat &amp; Jack™ Breathable 2pc Pajamas
+                  </h4>
+                  <span class="text-lg font-extrabold text-emerald-700 shrink-0">~$12.00</span>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  Lightweight, breathable long-sleeve top and matching pajama pants with a fun treats-cafe print—super soft and airy so she stays comfortable all night.
+                </p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                  <strong>Why it works well:</strong> Breathable cotton-blend knit, tagless comfort, and great for Hanukkah nights.
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 space-y-2">
+              <a href="https://www.target.com/p/girls-39-treats-cafe-long-sleeve-shirt-and-pants-2pc-pajama-set-cat-38-jack-8482-cream-pink-m/-/A-95283858" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm shadow-sm transition">
+                View at Target
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="https://www.amazon.com/s?k=Burts+Bees+Baby+Girls+100+Cotton+Pajamas+Size+6" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold text-sm shadow-sm transition">
+                Search 100% Cotton PJs on Amazon
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-8 mt-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <p>Prepared with love for Grandma &amp; Grandpa &bull; Prices are approximate and may vary slightly by store.</p>
+      <p class="font-medium text-slate-700">Tip: Let us know which one you pick so we can mark it off the list!</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Filtering Script -->
+  <script>
+    let activeKid = 'all';
+    let activeBudget = 'all';
+
+    function setKidFilter(kid) {
+      activeKid = kid;
+      document.querySelectorAll('.kid-btn').forEach(btn => {
+        if (btn.getAttribute('data-kid-filter') === kid) {
+          btn.classList.remove('bg-slate-800', 'text-slate-200', 'border', 'border-slate-600');
+          btn.classList.add('bg-white', 'text-slate-900', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-white', 'text-slate-900', 'shadow-sm');
+          btn.classList.add('bg-slate-800', 'text-slate-200', 'border', 'border-slate-600');
+        }
+      });
+      applyFilters();
+    }
+
+    function setBudgetFilter(budget) {
+      activeBudget = budget;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.getAttribute('data-filter') === budget) {
+          btn.classList.remove('bg-slate-800', 'text-slate-200', 'border', 'border-slate-600');
+          btn.classList.add('bg-amber-400', 'text-slate-900', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-amber-400', 'text-slate-900', 'shadow-sm');
+          btn.classList.add('bg-slate-800', 'text-slate-200', 'border', 'border-slate-600');
+        }
+      });
+      applyFilters();
+    }
+
+    function applyFilters() {
+      // Show/hide kid sections
+      document.querySelectorAll('.kid-section').forEach(kidSec => {
+        const kidMatches = activeKid === 'all' || kidSec.getAttribute('data-kid') === activeKid;
+        kidSec.style.display = kidMatches ? 'block' : 'none';
+      });
+
+      // Show/hide individual gift cards based on budget
+      document.querySelectorAll('.gift-card').forEach(card => {
+        if (activeBudget === 'all' || card.getAttribute('data-budget') === activeBudget) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      // Hide empty category headers if all cards inside them are filtered out
+      document.querySelectorAll('.category-section').forEach(section => {
+        const visibleCards = Array.from(section.querySelectorAll('.gift-card')).filter(
+          c => c.style.display !== 'none'
+        );
+        section.style.display = visibleCards.length > 0 ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
